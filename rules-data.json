@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "status": "unverified_legacy",
+  "verified_at": null,
+  "source": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.441228",
+  "rules": [
+    [
+      "Lydekų žvejyba draudžiama",
+      "02-01",
+      "04-30",
+      "Visi vidaus vandenys, išskyrus teisės aktuose numatytas išimtis."
+    ],
+    [
+      "Sterkų žvejyba draudžiama",
+      "03-01",
+      "05-31",
+      "Sezoninė neršto apsauga."
+    ],
+    [
+      "Kiršlių žvejyba draudžiama",
+      "03-01",
+      "05-15",
+      "Sezoninė neršto apsauga."
+    ],
+    [
+      "Salačių žvejyba draudžiama",
+      "04-01",
+      "05-15",
+      "Sezoninė neršto apsauga."
+    ],
+    [
+      "Šamų žvejyba draudžiama",
+      "11-01",
+      "04-01",
+      "Draudimas apima metų sandūrą."
+    ],
+    [
+      "Vėgėlių žvejyba draudžiama",
+      "12-15",
+      "01-31",
+      "Draudimas apima metų sandūrą."
+    ],
+    [
+      "Sykų žvejyba draudžiama",
+      "10-01",
+      "12-31",
+      "Sezoninis draudimas."
+    ],
+    [
+      "Margųjų upėtakių žvejyba draudžiama",
+      "10-01",
+      "12-31",
+      "Kitais laikotarpiais paprastai privaloma paleisti."
+    ],
+    [
+      "Masalui naudoti žuvelę draudžiama",
+      "01-02",
+      "04-30",
+      "Išimtis Kuršių marioms; žuvies gabalėlis leidžiamas."
+    ],
+    [
+      "Tamsiu paros metu draudžiama žvejoti nurodytuose Nemuno ir Nevėžio ruožuose",
+      "12-15",
+      "01-31",
+      "Nemunas: Gėgės žiotys – Jurbarko tiltas; Nevėžis: žiotys – Babtų tiltas."
+    ]
+  ],
+  "four": [
+    [
+      "Neris",
+      "nuo kelio Nr. 262 tilto iki Žirmūnų tilto Vilniuje"
+    ],
+    [
+      "Neris",
+      "nuo Valakupių tilto iki geležinkelio Vilnius–Ignalina tilto"
+    ],
+    [
+      "Neris",
+      "nuo Buivydžių pėsčiųjų tilto iki Baluošos žiočių"
+    ],
+    [
+      "Šventoji (Neries intakas)",
+      "nuo žiočių iki Dagios žiočių ir nuo Kavarsko užtvankos iki Anykščių užtvankos, išskyrus Kavarsko tvenkinį"
+    ],
+    [
+      "Siesartis",
+      "nuo žiočių iki Želvos–Balninkų tilto"
+    ],
+    [
+      "Širvinta",
+      "nuo žiočių iki Liukonių tilto"
+    ],
+    [
+      "Dubysa",
+      "nuo žiočių iki Kražantės žiočių"
+    ],
+    [
+      "Jūra",
+      "nuo žiočių iki Balskų užtvankos"
+    ],
+    [
+      "Minija",
+      "nuo Lankupių iki Salanto žiočių"
+    ],
+    [
+      "Veiviržas",
+      "nuo žiočių iki kelio Veiviržėnai–Švėkšna tilto"
+    ],
+    [
+      "Šventoji (pajūrio)",
+      "nuo Kopų g. pėsčiųjų tilto iki Luknės žiočių"
+    ],
+    [
+      "Akmena–Danė",
+      "nuo Liepų gatvės tęsinio tilto iki Kretingos malūno patvankos"
+    ]
+  ],
+  "two": [
+    [
+      "Šalčia",
+      "nuo žiočių iki Visinčios žiočių"
+    ],
+    [
+      "Šyša",
+      "aukščiau Šilutės žuvų pralaidos"
+    ],
+    [
+      "Ūla",
+      "upė įtraukta į 2 priedą; tiksliam ruožui tikrink priedą"
+    ],
+    [
+      "Grūda",
+      "upė įtraukta į 2 priedą; tiksliam ruožui tikrink priedą"
+    ],
+    [
+      "Skroblus",
+      "upė įtraukta į 2 priedą; tiksliam ruožui tikrink priedą"
+    ]
+  ],
+  "special": [
+    [
+      "Neris",
+      "nuo Žirmūnų tilto iki Valakupių tilto Vilniuje: draudžiami dirbtiniai masalai ir žuvelė",
+      "09-16",
+      "12-31"
+    ],
+    [
+      "Šventoji (Neries intakas)",
+      "nuo Dagios žiočių iki Kavarsko užtvankos: draudžiami dirbtiniai masalai ir žuvelė",
+      "10-16",
+      "12-31"
+    ],
+    [
+      "Neris",
+      "nuo Karaliaus Mindaugo tilto iki Žirmūnų tilto: žvejyba draudžiama",
+      "09-16",
+      "10-15"
+    ]
+  ],
+  "notice": "Perkelti iš ankstesnės demonstracinės programėlės. Teisinis tikslumas ir aktualumas nepatvirtinti."
+}
