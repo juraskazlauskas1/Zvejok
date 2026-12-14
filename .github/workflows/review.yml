@@ -1,0 +1,42 @@
+name: ZvejOK taisykliu atitikties patikra
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 6 * * *'
+permissions:
+  contents: write
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/review.py
+      - name: Save status
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add rules-review-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update rules review status'
+            git pull --rebase
+            git push
+          fi
+      - name: Open review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          s=json.load(open('rules-review-status.json'))
+          if s['review_required']:
+            revision=s['source_revision'] or 'nezinoma'
+            title='ŽvejOK: taisyklių duomenis reikia patikrinti - '+revision
+            existing=subprocess.run(['gh','issue','list','--state','open','--json','title'],capture_output=True,text=True,check=True)
+            if title not in existing.stdout:
+              body='''Reikia patikrinti oficialią D1-14 redakciją ir visus priedus.\n\n- [ ] Sezoninės draudimų datos ir išimtys\n- [ ] Žuvų dydžiai ir leidžiami kiekiai\n- [ ] Upių ruožai ir specialieji draudimai\n- [ ] Įsigaliojimo datos\n- [ ] Atnaujinti rules-data.json tik po patikros\n- [ ] Įrašyti verified_revision ir verified_at\n\nAutomatinis kodas NEGALI pats patvirtinti teisės normų.'''
+              subprocess.run(['gh','issue','create','--title',title,'--body',body],check=True)
+          PY
