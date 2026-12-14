@@ -1,4 +1,7 @@
 {
-  "status": "not_checked",
-  "note": "Pirmas patikrinimas dar neįvykdytas."
+  "checked_at": "2026-12-14T13:11:49.052007+00:00",
+  "source": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.441228",
+  "sha256": "84e69e7d1af338d22f6c0b4ffa8ba0aad7d66491aae9f64553a58e3f613734f4",
+  "status": "no_detected_change",
+  "note": "Stebimas puslapio turinys, ne teisinė redakcija. Taisyklių duomenys automatiškai nekeičiami."
 }
