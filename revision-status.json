@@ -1,9 +1,7 @@
 {
-  "checked_at": "2026-12-14T13:39:30.912778+00:00",
+  "checked_at": "2026-12-14T13:50:48.636514+00:00",
   "source": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.441228",
-  "status": "check_failed",
-  "revision": null,
+  "revision": "2026-05-14",
   "previous_revision": null,
-  "note": "Ši patikra nekeičia žvejybos ribojimų.",
-  "error": "Nepavyko patikimai aptikti galiojančios redakcijos datos"
+  "status": "no_detected_change"
 }
