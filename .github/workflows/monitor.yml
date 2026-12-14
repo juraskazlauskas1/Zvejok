@@ -1,0 +1,31 @@
+name: Tikrinti zvejybos taisykliu saltini
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/check.py
+      - name: Save status
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add rules-monitor.json
+          git diff --cached --quiet || (git commit -m 'Update rule source monitoring status' && git push)
+      - name: Create review issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(cat monitor-change.txt)" = 'changed' ]; then
+            gh issue create --title 'ZvejOK: teisės akto šaltinis pasikeitė - reikia peržiūros' --body 'Automatinis tikrinimas aptiko šaltinio puslapio turinio pasikeitimą. Patikrinkite galiojančią redakciją, įsigaliojimo datas ir programėlės taisykles. Tai nėra patvirtintas teisės normų pakeitimas.'
+          fi
