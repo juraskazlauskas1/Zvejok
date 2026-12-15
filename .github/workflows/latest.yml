@@ -1,0 +1,41 @@
+name: ZvejOK naujausios redakcijos aptikimas
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '12 7 * * *'
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check current edition metadata
+        id: check
+        continue-on-error: true
+        run: python scripts/check_latest.py
+      - name: Create issue if needed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          s=json.load(open('legal-snapshots/latest-edition-status.json'))
+          if s['status'] in ('review_required','check_failed'):
+              title='ZvejOK: nauja redakcija arba patikros klaida'
+              r=subprocess.run(['gh','issue','list','--state','open','--search',title,'--json','number'],capture_output=True,text=True,check=True)
+              if not json.loads(r.stdout):
+                  subprocess.run(['gh','issue','create','--title',title,'--body',f"Patikros būsena: {s['status']}. Oficialus šaltinis: {s['source']}. Patikrinkite redakciją, priedus ir įsigaliojimą. rules-data.json automatiškai nekeisti."],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: latest-edition-check
+          path: legal-snapshots/latest-edition-status.json
+      - name: Fail if metadata unavailable
+        if: steps.check.outcome == 'failure'
+        run: exit 1
