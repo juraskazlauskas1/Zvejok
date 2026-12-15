@@ -1,0 +1,50 @@
+name: ZvejOK teksto archyvas ir palyginimas
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 6 * * *'
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: zvejok-legal-auto
+  cancel-in-progress: false
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch and compare
+        run: python scripts/fetch_legal.py
+      - name: Archive snapshots in repository
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add legal-snapshots/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive legal text check'
+            git push
+          fi
+      - name: Open review issue on change
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          s=json.load(open('legal-snapshots/snapshot.json'))
+          if s['status']=='review_required':
+              title='ZvejOK: peržiūrėti oficialaus teksto pasikeitimą'
+              existing=subprocess.run(['gh','issue','list','--state','open','--search',title,'--json','number'],capture_output=True,text=True,check=True)
+              if not json.loads(existing.stdout):
+                  subprocess.run(['gh','issue','create','--title',title,'--body','Patikrinti legal-snapshots/changes.diff ir oficialų šaltinį. NEKEISTI rules-data.json be teisinio patvirtinimo.'],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: legal-comparison
+          path: legal-snapshots/
