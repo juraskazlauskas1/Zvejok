@@ -1,0 +1,40 @@
+name: ZvejOK kasdiene patikra ir saugus publikavimas
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 6 * * *'
+permissions:
+  contents: write
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Patikrinti JSON struktura
+        run: python scripts/validate_rules.py rules-data.json
+      - name: Paleisti esama redakcijos stebejima
+        run: python scripts/zvejok_pipeline.py
+      - name: Issaugoti patikros ataskaitas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zvejok-daily-report
+          path: |
+            legal-snapshots/
+            revision-status.json
+            rules-review-status.json
+          if-no-files-found: warn
+      - name: Patvirtintu duomenu publikavimas
+        if: success()
+        run: python scripts/publish_approved.py
+      - name: Issaugoti tik patikrintus pakeitimus
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add rules-data.json legal-snapshots revision-status.json rules-review-status.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then git commit -m 'ZvejOK daily data sync'; git push; fi
