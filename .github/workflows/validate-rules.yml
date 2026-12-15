@@ -1,0 +1,26 @@
+name: ZvejOK taisykliu struktūros patikra
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'rules-data.json'
+      - 'approved/rules-data.json'
+      - 'scripts/validate_rules.py'
+      - '.github/workflows/validate-rules.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate live JSON schema
+        run: python scripts/validate_rules.py rules-data.json
+      - name: Validate candidate if present
+        run: |
+          if test -f approved/rules-data.json; then
+            python scripts/validate_rules.py approved/rules-data.json --publish
+          fi
