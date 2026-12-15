@@ -8,61 +8,91 @@
       "Lydekų žvejyba draudžiama",
       "02-01",
       "04-30",
-      "Visi vidaus vandenys, išskyrus teisės aktuose numatytas išimtis."
+      "11.1.9"
     ],
     [
       "Sterkų žvejyba draudžiama",
       "03-01",
       "05-31",
-      "Sezoninė neršto apsauga."
+      "11.1.10"
     ],
     [
       "Kiršlių žvejyba draudžiama",
       "03-01",
       "05-15",
-      "Sezoninė neršto apsauga."
+      "11.1.12"
     ],
     [
       "Salačių žvejyba draudžiama",
       "04-01",
       "05-15",
-      "Sezoninė neršto apsauga."
+      "11.1.11"
     ],
     [
       "Šamų žvejyba draudžiama",
       "11-01",
       "04-01",
-      "Draudimas apima metų sandūrą."
+      "11.1.17"
     ],
     [
       "Vėgėlių žvejyba draudžiama",
       "12-15",
       "01-31",
-      "Draudimas apima metų sandūrą."
+      "11.1.15"
     ],
     [
       "Sykų žvejyba draudžiama",
       "10-01",
       "12-31",
-      "Sezoninis draudimas."
+      "11.1.14"
     ],
     [
       "Margųjų upėtakių žvejyba draudžiama",
       "10-01",
       "12-31",
-      "Kitais laikotarpiais paprastai privaloma paleisti."
+      "11.1.13"
+    ],
+    [
+      "Žiobrių žvejyba draudžiama",
+      "05-15",
+      "06-15",
+      "11.1.16"
+    ],
+    [
+      "Siauražnyplių vėžių žvejyba draudžiama",
+      "10-15",
+      "07-15",
+      "11.1.18"
+    ],
+    [
+      "Karšių žvejyba Nemuno deltos regioniniame parke draudžiama",
+      "04-20",
+      "05-20",
+      "11.1.19; išimtis polderiuose"
     ],
     [
       "Masalui naudoti žuvelę draudžiama",
       "01-02",
       "04-30",
-      "Išimtis Kuršių marioms; žuvies gabalėlis leidžiamas."
+      "10.19; išimtis Kuršių marioms ir žuvies gabalėliui"
     ],
     [
       "Tamsiu paros metu draudžiama žvejoti nurodytuose Nemuno ir Nevėžio ruožuose",
       "12-15",
       "01-31",
-      "Nemunas: Gėgės žiotys – Jurbarko tiltas; Nevėžis: žiotys – Babtų tiltas."
+      "10.10; Nemunas: Gėgės žiotys – Jurbarko tiltas; Nevėžis: žiotys – Babtų tiltas"
+    ],
+    [
+      "Neryje nuo saulės laidos iki patekėjimo draudžiama žvejoti",
+      "03-20",
+      "04-20",
+      "10.23"
+    ],
+    [
+      "Kauno mariose 400 m zonoje apie Dabintos pusiasalį draudžiama žvejoti",
+      "04-20",
+      "05-20",
+      "10.9"
     ]
   ],
   "four": [
@@ -117,30 +147,678 @@
   ],
   "two": [
     [
-      "Šalčia",
-      "nuo žiočių iki Visinčios žiočių"
+      "Avirė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Bilsinyčia",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Dievogala",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Gauja",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Karklė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Kerupė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Lapainia",
+      "Lapainia (kelias Nr. 129–žiotys)"
+    ],
+    [
+      "Liekė",
+      "Liekė (nuo žiočių iki Liekaičio žiočių)"
+    ],
+    [
+      "Mara",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Medukštėlė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Merkys",
+      "Merkys (aukščiau Ožkelaičių tilto)"
+    ],
+    [
+      "Ova",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Ratnyčia",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Rėvuona",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Samė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Skirpstauja",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Strūzda",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šustis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
     ],
     [
       "Šyša",
-      "aukščiau Šilutės žuvų pralaidos"
+      "Šyša (aukščiau Šilutės žuvų pralaidos)"
     ],
     [
-      "Ūla",
-      "upė įtraukta į 2 priedą; tiksliam ruožui tikrink priedą"
+      "Verknė",
+      "Verknė (Aukštadvario HE–Gripiškės)"
+    ],
+    [
+      "Viešvilė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Žvirgždė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Beržūna",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Beržupis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Cirvija",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Derežna",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Derežnytė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Duobupis D",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Geluža",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Graužupis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
     ],
     [
       "Grūda",
-      "upė įtraukta į 2 priedą; tiksliam ruožui tikrink priedą"
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Lukna",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Maltupis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Mažoji Kena",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Nedzingė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Pasgrinda",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
     ],
     [
       "Skroblus",
-      "upė įtraukta į 2 priedą; tiksliam ruožui tikrink priedą"
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Spengla",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šalčia",
+      "Šalčia (nuo žiočių iki Visinčios žiočių)"
+    ],
+    [
+      "Taurupis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Turė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Ūla",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Uosupis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Vardauka",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Verseka",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Bezdonė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Bražuolė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Dūkšta",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Juodė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Kamaja",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Kena",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Vilnia",
+      "Vilnia (nuo žiočių iki Kenos žiočių)"
+    ],
+    [
+      "Laukysta",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Lokys",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Lomena",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Manierka",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Mozūriškanka",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Musė",
+      "Musė (nuo žiočių iki Bartkuškio užtvankos)"
+    ],
+    [
+      "Nemenčia",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Riešė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Rudamina",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Saidė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Strūna",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Strūna",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šešuva",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Taurija",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Veršupis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Vokė",
+      "Vokė (Mūrinė Vokė–žiotys)"
+    ],
+    [
+      "Žalesa",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Žiežmara",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Žeimena",
+      "Žeimena (nuo žiočių iki Lakajos žiočių)"
+    ],
+    [
+      "Jusinė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Lakaja",
+      "Lakaja (Lakajos ež.–žiotys)"
+    ],
+    [
+      "Luknelė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Mera",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Peršokšna",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Petruškė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Saria",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Skerdiksna",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Skirda",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Armona",
+      "Armona (Dovydiškių užtv.–žiotys)"
+    ],
+    [
+      "Grabuosta",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Nevėža",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Pelyša",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Siesartis",
+      "Siesartis (Želvos–Balninkų tiltas – kelio Nr. 2803 tiltas)"
+    ],
+    [
+      "Storė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Taurožė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Virinta",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Želva",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Dratvinys",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Gynėvė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Kirkšnovė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Kražantė",
+      "Kražantė (Kelmės miesto I tvenkinys – žiotys)"
+    ],
+    [
+      "Lapišė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Luknė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Mūkė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šventupis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Agluona",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Aitra",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Akmena",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Ančia",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Apusinas",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Balčia",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Bebirva",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Bremena",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Egluona",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Ežeruona",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Giluvė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Irtuona",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Ižnė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Lokysta",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šaltuona",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šešuvis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šunija",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Trišiūkštė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Upyna",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Upynikė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Vėžus",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Agluona",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Aisė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Alantas",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Ašva",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Babrungas",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Blendžiava",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Didžioji Sruoja",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Dirsteika",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Gerdaujė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Graumena",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Judrė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Kapupis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Karkluoja",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Lukna",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Minija",
+      "Minija (Didovo ež.–Salanto žiotys)"
+    ],
+    [
+      "Mišupė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Pala",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Salantas",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šalpė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Sausdravas",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šilupis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Skinija",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šlužmė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šviekšnelė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Trumpė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Upita",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Veiviržas",
+      "Veiviržas (kelio Veiviržėnai–Švėkšna tiltas–ištakos)"
+    ],
+    [
+      "Vieštovė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Žvelesys",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Žvelsa",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Apšė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Babrūnė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Bonalė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Darba",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Degalas",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Juodupis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Kaltis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Kulšė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Luknė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Luoba",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Ringelis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Sartis",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šata",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Smeltalė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Smeltaitė",
+      "Smeltaitė (nuo žiočių iki Jonušų k. Durpyno g. tilto)"
+    ],
+    [
+      "Žyba",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Lūšė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Šerkšnė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
+    ],
+    [
+      "Višetė",
+      "Visa upė pagal 2 priedą; patikrink priedo išimtis"
     ]
   ],
   "special": [
     [
       "Neris",
-      "nuo Žirmūnų tilto iki Valakupių tilto Vilniuje: draudžiami dirbtiniai masalai ir žuvelė",
+      "nuo Žirmūnų tilto iki Valakupių tilto: draudžiami dirbtiniai masalai ir žuvelė",
       "09-16",
       "12-31"
     ],
@@ -152,10 +830,266 @@
     ],
     [
       "Neris",
-      "nuo Karaliaus Mindaugo tilto iki Žirmūnų tilto: žvejyba draudžiama",
+      "nuo Žirmūnų tilto iki Karaliaus Mindaugo tilto: žvejyba draudžiama",
       "09-16",
       "10-15"
     ]
   ],
-  "notice": "Perkelti iš ankstesnės demonstracinės programėlės. Teisinis tikslumas ir aktualumas nepatvirtinti."
+  "edition": "2026-05-14",
+  "annexes": {
+    "1": {
+      "rule": "Draudžiama ištisus metus",
+      "items": [
+        "Jūra: Tauragės miesto vandenvietės užtvanka – Tauragės Versmės gimnazija; 500 m žemyn nuo Balskų užtvankos",
+        "Nemunas: Kauno HE užtvanka – 500 m žemiau",
+        "Šventoji: Kavarskas–Kurkliai tiltas – Kavarsko užtvanka; Anykščių A. Vienuolio g. tiltas – Anykščių užtvanka",
+        "Krokų lankos botaninis–zoologinis draustinis",
+        "Kuršių marios tarp Atmatos ir Skirvytės arčiau nei 1 km nuo kranto; Kniaupo įlanka",
+        "Rezervatų telkiniai, jei neorganizuota limituota žvejyba",
+        "Valstybiniai akvakultūros tvenkiniai"
+      ]
+    },
+    "2": {
+      "period": [
+        "10-01",
+        "12-31"
+      ],
+      "entries": 167
+    },
+    "3": {
+      "period": [
+        "09-16",
+        "10-15"
+      ],
+      "items": [
+        [
+          "Neris",
+          "J. Ralio g. tiltas Jonavoje – Karaliaus Mindaugo tiltas Vilniuje; Valakupių tiltas – valstybės siena"
+        ],
+        [
+          "Žeimena",
+          "žiotys – Lakajos žiotys"
+        ],
+        [
+          "Vilnia",
+          "žiotys – Kenos žiotys"
+        ],
+        [
+          "Šventoji",
+          "žiotys – Dagios žiotys; Kavarsko užtvanka – A. Vienuolio g. tiltas Anykščiuose, išskyrus Kavarsko tvenkinį"
+        ],
+        [
+          "Siesartis",
+          "žiotys – Želvos–Balninkų tiltas"
+        ],
+        [
+          "Širvinta",
+          "žiotys – Liukonių tiltas"
+        ],
+        [
+          "Dubysa",
+          "žiotys – Kražantės žiotys"
+        ],
+        [
+          "Jūra",
+          "žiotys – Tauragės Versmės gimnazija"
+        ],
+        [
+          "Minija",
+          "Lankupiai – Salanto žiotys"
+        ],
+        [
+          "Veiviržas",
+          "žiotys – Klaipėda–Šilutė geležinkelio tiltas"
+        ],
+        [
+          "Akmena–Danė",
+          "Liepų gatvės tęsinio tiltas – Kretingos malūno patvanka"
+        ],
+        [
+          "Šventoji (pajūrio)",
+          "žiotys – Laukžemės malūno užtvanka"
+        ]
+      ]
+    },
+    "4": {
+      "period": [
+        "10-16",
+        "12-31"
+      ],
+      "entries": 12
+    },
+    "5": {
+      "period": [
+        "09-16",
+        "10-15"
+      ],
+      "items": [
+        [
+          "Neris",
+          "Žirmūnų tiltas – Karaliaus Mindaugo tiltas; Bezdonės, Bražuolės, Musės, Šventosios, Veržuvos, Vokės, Žeimenos žiočių atkarpos pagal 5 priedą"
+        ],
+        [
+          "Šventoji",
+          "Siesarties, Širvintos, Žuvintės žiočių atkarpos pagal 5 priedą"
+        ],
+        [
+          "Jūra",
+          "Ežeruonos ir Šešuvio žiočių atkarpos pagal 5 priedą"
+        ],
+        [
+          "Minija",
+          "Agluonos, Salanto ir Veiviržo žiočių atkarpos pagal 5 priedą"
+        ]
+      ]
+    },
+    "6": {
+      "period": [
+        "07-01",
+        "12-01"
+      ],
+      "items": [
+        [
+          "Nemunas",
+          "Jūros žiotys ir 100 m žemiau dešiniuoju krantu"
+        ],
+        [
+          "Nemunas",
+          "150 m aukščiau Dubysos žiočių – Meškupio žiotys"
+        ],
+        [
+          "Nemunas",
+          "Piliakalnio upelio žiotys – Upesnio žiotys"
+        ],
+        [
+          "Nemunas",
+          "Nevėžio žiotys ir 100 m žemiau dešiniuoju krantu"
+        ]
+      ]
+    },
+    "7": {
+      "waterbodies": [
+        "Alovė",
+        "Antakmenių ež.",
+        "Biržulis",
+        "Dviragis",
+        "Gėlių ež.",
+        "Ilgės",
+        "Ilmėdas",
+        "Imbradas",
+        "Kalvių",
+        "Kampuolis",
+        "Kaviškis",
+        "Kiaunas",
+        "Kiementas",
+        "Mūšėjus",
+        "Lūkstas",
+        "Mosėdžio I tv.",
+        "Neveiglas",
+        "Paršežeris",
+        "Prapuntas",
+        "Riešė",
+        "Savistas",
+        "Simno ež.",
+        "Širvys",
+        "Šventas",
+        "Veisiejis",
+        "Zapsys",
+        "Žiezdrelis"
+      ],
+      "conditions": "Karpinės žuvys nemokamai, kiekis neribojamas išskyrus lynus; plėšriosios tik dirbtiniais masalais ir 1 įrankiu; 1 lydeka ir 1 sterkas nuo 65 cm; naudojant sonarą visas lydekas ir sterkus paleisti; papildomos vietinės išimtys pagal priedą",
+      "exceptions": [
+        "Biržulis: iš vandens transporto priemonių draudžiama iki liepos 31 d.",
+        "Ilgės: žvejyba draudžiama balandžio 1 – rugpjūčio 1 d.",
+        "Riešė ir Šventas: draudžiama gaudyti baltuosius plačiakakčius",
+        "Veisiejis: Niedaus draustinyje draudžiama balandžio 1 – rugpjūčio 1 d."
+      ]
+    }
+  },
+  "catch_limits": {
+    "fish_per_trip": {
+      "šamas": 1,
+      "lydeka": 2,
+      "sterkas": 2,
+      "kiršlys": 2,
+      "salatis": 2,
+      "ūsorius": 2,
+      "vėgėlė": 3,
+      "ungurys": 3,
+      "šapalas": 5,
+      "meknė": 5
+    },
+    "combined_limit_species": [
+      "lydeka",
+      "sterkas",
+      "kiršlys",
+      "salatis",
+      "ūsorius",
+      "vėgėlė",
+      "ungurys",
+      "šapalas",
+      "meknė"
+    ],
+    "combined_limit": 5,
+    "weight_kg": 5,
+    "weight_kg_kursiu_marios": 7,
+    "source_points": [
+      "5",
+      "6"
+    ]
+  },
+  "sizes_cm": {
+    "šamas": {
+      "min": 75
+    },
+    "lašiša": {
+      "min": 65
+    },
+    "šlakis": {
+      "min": 65
+    },
+    "salatis": {
+      "min": 55
+    },
+    "vėgėlė": {
+      "min": 45
+    },
+    "ūsorius": {
+      "min": 45
+    },
+    "sterkas": {
+      "min": 50,
+      "max": 65
+    },
+    "lydeka": {
+      "min": 50,
+      "max": 80,
+      "exception": "2 priedo upėse dydžių ribojimas netaikomas"
+    },
+    "kiršlys": {
+      "min": 30
+    },
+    "šapalas": {
+      "min": 30
+    },
+    "meknė": {
+      "min": 30
+    },
+    "lynas": {
+      "min": 25
+    },
+    "karpis": {
+      "min": 40
+    },
+    "baltasis amūras": {
+      "min": 40
+    },
+    "margasis plačiakaktis": {
+      "min": 40
+    },
+    "siauražnyplis vėžys": {
+      "min": 10
+    }
+  },
+  "notice": "Struktūruota pagal vartotojo pateiktą 2026-05-14 redakcijos tekstą. Oficialus aktualumas ir visų priedų išimčių tikslumas nepriklausomai nepatvirtinti. Papildomi annexes, catch_limits, sizes_cm laukai dabartiniame index.html dar neatvaizduojami."
 }
