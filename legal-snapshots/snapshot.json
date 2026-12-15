@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-15T08:15:37.496844+00:00",
+  "status": "first_snapshot",
+  "sha256": "652e6a2de9786b43a181442d776ef3db0a53433b7833a1a130fb3b17f22b7d7d",
+  "previous_sha256": null,
+  "source": "https://e-seimas.lrs.lt/rs/actualedition/TAIS.441228/MNDuGCHhds/format/MSO2010_DOCX/",
+  "source_type": "pinned_official_docx",
+  "note": "Pinned edition only: does not discover newer editions. Never auto-publish rules-data.json."
+}
