@@ -10,8 +10,14 @@ SOURCE=ROOT/'legal-snapshots'/'changes.diff'
 CURRENT=ROOT/'rules-data.json'
 OUT=ROOT/'legal-review'
 OUT.mkdir(exist_ok=True)
-if not CURRENT.exists() or not SOURCE.exists():
-    raise SystemExit('Missing rules-data.json or legal-snapshots/changes.diff')
+if not CURRENT.exists():
+    raise SystemExit('Missing rules-data.json in repository root. Check file path.')
+if not SOURCE.exists():
+    report={'status':'waiting_for_first_change','schema_version':2,'source_diff':str(SOURCE),'candidates':[], 'notice':'No changes.diff exists yet; no legal change analysis performed.'}
+    (OUT/'proposals.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (OUT/'review.md').write_text('# ŽvejOK\n\nDar nėra changes.diff. Laukiama tikro oficialaus teksto pasikeitimo.\n',encoding='utf-8')
+    print('No changes.diff yet: waiting_for_first_change')
+    raise SystemExit(0)
 data=json.loads(CURRENT.read_text(encoding='utf-8'))
 if data.get('schema_version')!=2: raise SystemExit('Unsupported schema_version')
 terms={
