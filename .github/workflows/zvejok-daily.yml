@@ -30,7 +30,12 @@ jobs:
           if-no-files-found: warn
       - name: Patvirtintu duomenu publikavimas
         if: success()
-        run: python scripts/publish_approved.py
+        run: |
+          if [ -f approved/rules-data.json ] && [ -f approved/release.json ]; then
+            python scripts/publish_approved.py
+          else
+            echo 'No approved release. Monitoring succeeded; publication skipped.'
+          fi
       - name: Issaugoti tik patikrintus pakeitimus
         if: success()
         run: |
