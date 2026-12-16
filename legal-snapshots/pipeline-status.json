@@ -1,9 +1,8 @@
 {
-  "checked_at": "2026-12-16T07:28:32.522212+00:00",
+  "checked_at": "2026-12-16T08:17:46.894321+00:00",
   "source": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.441228",
   "archived_edition_from": "2026-05-14",
   "publication": "not_performed",
-  "current_edition_from": "2026-05-14",
-  "status": "no_detected_change",
-  "sha256": "652e6a2de9786b43a181442d776ef3db0a53433b7833a1a130fb3b17f22b7d7d"
+  "status": "check_failed",
+  "error": "HTTP Error 403: Forbidden"
 }
