@@ -1,8 +1,8 @@
 {
-  "status": "review_required",
-  "source_revision": "2026-05-14",
+  "status": "source_unavailable",
+  "source_revision": null,
   "data_revision": null,
   "review_required": true,
-  "checked_at": "2026-12-16T07:43:49.686774+00:00",
+  "checked_at": "2026-12-17T07:43:54.895482+00:00",
   "warning": "Ši patikra nereiškia, kad taisyklių turinys teisiškai patvirtintas."
 }
