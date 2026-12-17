@@ -1,7 +1,6 @@
 {
-  "checked_at": "2026-12-16T07:23:33.528011+00:00",
+  "checked_at": "2026-12-17T07:23:06.162331+00:00",
   "source": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.441228",
-  "sha256": "413da68172ace8ca73dd33ce9ca7c46806b37fda96cf86422098ad25f7173415",
-  "status": "review_required",
-  "note": "Stebimas puslapio turinys, ne teisinė redakcija. Taisyklių duomenys automatiškai nekeičiami."
+  "status": "check_failed",
+  "note": "HTTP Error 403: Forbidden"
 }
